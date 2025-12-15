@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ביקור מחודש בטקסונומיה של בלום בעידן הבינה המלאכותית</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Heebo', sans-serif; }
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .level-card {
+            transition: all 0.3s ease;
+        }
+        .level-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        /* Custom Bullet Styling */
+        .custom-list li {
+            position: relative;
+            padding-right: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .custom-list li::before {
+            content: "•";
+            position: absolute;
+            right: 0;
+            color: currentColor;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-800 pb-12">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 py-6">
+            <h1 class="text-3xl md:text-4xl font-black text-center text-slate-900 mb-2">
+                ביקור מחודש בטקסונומיה של בלום
+                <span class="block text-indigo-600">בעידן הבינה המלאכותית</span>
+            </h1>
+            <p class="text-center text-slate-600 max-w-3xl mx-auto text-lg leading-relaxed">
+                לכל רמת למידה (שלב) מוצעת פעילויות לביצוע עם תלמידים לאחר קבלת תשובה ממודל שפה וכן פעילות בעזרת כלי בינה ע"פ רמת הלמידה.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8">
+
+        <!-- Legend / Explanation Grid
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8 text-sm">
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+                <div class="p-2 bg-slate-100 rounded-lg text-slate-600"><i data-lucide="brain-circuit"></i></div>
+                <span class="font-bold text-slate-700">יכולת קוגניטיבית</span>
+            </div>
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+                <div class="p-2 bg-rose-50 rounded-lg text-rose-600"><i data-lucide="heart-handshake"></i></div>
+                <span class="font-bold text-slate-700">מיומנויות אנושיות ייחודיות</span>
+            </div>
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+                <div class="p-2 bg-blue-50 rounded-lg text-blue-600"><i data-lucide="users"></i></div>
+                <span class="font-bold text-slate-700">משימות כיתה (בכתב)</span>
+            </div>
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+                <div class="p-2 bg-purple-50 rounded-lg text-purple-600"><i data-lucide="sparkles"></i></div>
+                <span class="font-bold text-slate-700">משימות לתלמיד עם AI</span>
+            </div>
+        </div> -->
+
+        <!-- LEVEL 1: Remember / Knowledge -->
+        <article class="level-card bg-white rounded-2xl shadow-lg border-r-8 border-cyan-500 overflow-hidden">
+            <div class="bg-cyan-50 p-4 border-b border-cyan-100 flex items-center gap-4">
+                <div class="bg-cyan-500 text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl shadow-md">1</div>
+                <div>
+                    <h2 class="text-2xl font-black text-cyan-900">ידע / זיכרון (Remember / Knowledge)</h2>
+                    <p class="text-cyan-700 font-medium">היכולת הבסיסית לחפש/לבקש פרטי מידע, עובדות ומינוחים.</p>
+                    <p class="text-red-500 text-sm font-bold mt-1 bg-red-50 inline-block px-2 py-0.5 rounded border border-red-200">
+                        <i data-lucide="alert-triangle" class="inline w-3 h-3 ml-1"></i>
+                        שימו לב: רמה זו היא הכי בעייתית בעידן AI! השתמשו ברמה זו רק כבסיס
+                    </p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-slate-100">
+                <!-- Human Skills -->
+                <div class="p-6 bg-rose-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-rose-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i> מיומנויות אנושיות
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        אחזור מידע במצבים ללא טכנולוגיה: שליפת מידע עובדתי במצבים בהם הטכנולוגיה אינה נגישה באופן מיידי
+                    </p>
+                </div>
+                <!-- Class Tasks -->
+                <div class="p-6 bg-blue-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-blue-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="users" class="w-4 h-4"></i> משימות כיתה בעקבות תשובת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>בסיס: כתיבת פרומפט נכון</li>
+                        <li>יצירת תקציר מובנה של המידע שהתקבל מה-AI</li>
+                        <li>סימון מושגי מפתח והגדרתם</li>
+                        <li>בדיקת דיוק: בחירת 3 עובדות מהתשובה ובדיקתן במקורות אחרים (מהם המקורות?)</li>
+                        <li>רשום את סדר הפעולות שה-AI הציע לפתרון</li>
+                    </ul>
+                </div>
+                <!-- AI Tasks -->
+                <div class="p-6 bg-purple-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-purple-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i> משימות בעזרת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>לבנות סכמה מארגנת ליחידת לימוד בעזרת מודל שפה.</li>
+                        <li>שימוש בב"מ לקבלת משוב ראשוני על תוכן</li>
+                        <li>יצירת ראשי פרקים ליחידת לימוד</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- LEVEL 2: Understanding -->
+        <article class="level-card bg-white rounded-2xl shadow-lg border-r-8 border-teal-500 overflow-hidden">
+            <div class="bg-teal-50 p-4 border-b border-teal-100 flex items-center gap-4">
+                <div class="bg-teal-500 text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl shadow-md">2</div>
+                <div>
+                    <h2 class="text-2xl font-black text-teal-900">הבנה (Understanding)</h2>
+                    <p class="text-teal-700 font-medium">יכולת לפרש ולתרגם את הידע הנלמד לכדי משמעות. יכולת כתיבת פרומפט/חיפוש מתקדם.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-slate-100">
+                <div class="p-6 bg-rose-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-rose-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i> מיומנויות אנושיות
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        הקשר רגשי ומוסרי: הצגת תשובות בהקשר של שיקולים רגשיים, מוסריים או אתיים. בחירת מידע רלוונטי והסבר המשמעות והחשיבות שלו.
+                    </p>
+                </div>
+                <div class="p-6 bg-blue-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-blue-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="users" class="w-4 h-4"></i> משימות כיתה בעקבות תשובת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>הצגת המידע בפורמט ויזואלי (תרשים, טבלה)</li>
+                        <li>זיהוי דפוסים וקשרים בין רעיונות</li>
+                        <li>ניסוח המידע מחדש לקהל יעד שונה</li>
+                        <li>אתר והסבר את הרעיונות המרכזיים בתשובה של ה-AI</li>
+                        <li>השוואה בין שתי תשובות AI שונות על אותו נושא והסבר את ההבדלים</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-purple-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-purple-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i> משימות בעזרת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>"להתייעץ" עם מודל שפה תוך כדי דיון כיתתי לקבלת הסברים נוספים: התלמידים מציעים פרומפט לשאלה. מודל השפה עונה. כל תלמיד מסביר במילים שלו מה הבין. הכיתה משווה הסברים.</li>
+                        <li>שימוש במודלי שפה להרחבת נקודות מבט בדיון</li>
+                        <li>קבלת הסברים מגוונים על אותו נושא דרך שאילתות שונות</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- LEVEL 3: Application -->
+        <article class="level-card bg-white rounded-2xl shadow-lg border-r-8 border-green-500 overflow-hidden">
+            <div class="bg-green-50 p-4 border-b border-green-100 flex items-center gap-4">
+                <div class="bg-green-500 text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl shadow-md">3</div>
+                <div>
+                    <h2 class="text-2xl font-black text-green-900">יישום (Application)</h2>
+                    <p class="text-green-700 font-medium">שימוש בידע הנלמד והכללים שנלמדו לכדי יישומם בפועל במצבים חדשים. עריכה, שיתוף בתוכן.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-slate-100">
+                <div class="p-6 bg-rose-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-rose-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i> מיומנויות אנושיות
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        יישום בעולם הפיזי: תפעול, ביצוע, עריכת ניסויים ובדיקות בעולם האמיתי (הפיזי); יישום יצירתיות ודמיון אנושיים בפיתוח רעיונות ופתרונות.
+                    </p>
+                </div>
+                <div class="p-6 bg-blue-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-blue-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="users" class="w-4 h-4"></i> משימות כיתה בעקבות תשובת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>הוספת דוגמאות של התלמיד לאלה שהתקבלו בתשובה</li>
+                        <li>פתרון בעיה חדשה באמצעות העקרונות שנלמדו</li>
+                        <li>התאמת המידע להקשר מקומי או אישי</li>
+                        <li>השתמש במידע שקיבלת מה-AI לפתרון בעיה דומה בהקשר אחר</li>
+                        <li>תכנן ניסוי שיבדוק את העיקרון שהב"מ הסבירה</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-purple-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-purple-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i> משימות בעזרת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>יישום הידע בפורמט חדש</li>
+                        <li>הפקת תוצרי למידה באמצעות כלי ב"מ (משחקים, כרטיסיות, דגמים)</li>
+                        <li>יצירת חומרי למידה לתלמידים אחרים</li>
+                        <li>שימוש במחוללי תמונות להמחשת רעיונות שנלמדו</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- LEVEL 4: Analysis -->
+        <article class="level-card bg-white rounded-2xl shadow-lg border-r-8 border-yellow-500 overflow-hidden">
+            <div class="bg-yellow-50 p-4 border-b border-yellow-100 flex items-center gap-4">
+                <div class="bg-yellow-500 text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl shadow-md">4</div>
+                <div>
+                    <h2 class="text-2xl font-black text-yellow-900">ניתוח (Analysis)</h2>
+                    <p class="text-yellow-700 font-medium">פירוק יחידה נלמדת לחלקים המרכיבים אותה והבנת היחס בין הרכיבים. הבנת יסודות החומר הנלמד ואופן ארגונו. יצירת הקשרים.</p>
+                    <p class="text-yellow-800 text-sm font-bold mt-1 bg-yellow-100/50 inline-block px-2 py-0.5 rounded">
+                        <i data-lucide="star" class="inline w-3 h-3 ml-1 fill-yellow-600 stroke-none"></i>
+                        רמה זו מרכזית בעידן AI! התלמיד לומד לא לקבל תשובות כמובנות מאליהן, אלא לנתח אותן ביקורתית.
+                    </p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-slate-100">
+                <div class="p-6 bg-rose-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-rose-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i> מיומנויות אנושיות
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        חשיבה ביקורתית והנמקה: חשיבה ונימוק בתוך התחומים הקוגניטיביים והרגשיים (Affective domains); הצדקת הניתוח לעומק ובבהירות.
+                    </p>
+                </div>
+                <div class="p-6 bg-blue-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-blue-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="users" class="w-4 h-4"></i> משימות כיתה בעקבות תשובת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>זיהוי הנחות סמויות או הטיות בתשובות ב"מ</li>
+                        <li>ניתוח מהימנות המקורות שה-AI מסתמך עליהם</li>
+                        <li>פירוק תשובת הב"מ למרכיבים ובחינת הקשרים ביניהם</li>
+                        <li>נתח כיצד משתנה תשובת ה-AI כשמשנים פרמטר מסוים בשאלה</li>
+                        <li>נתח את התשובה של ה-AI והצג 3 הנחות יסוד שעליהן היא מבוססת</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-purple-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-purple-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i> משימות בעזרת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>חקירת prompts שונים והשוואת התוצאות</li>
+                        <li>השוואה בין תשובות שונות שהתקבלו מה-AI</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- LEVEL 5: Evaluate -->
+        <article class="level-card bg-white rounded-2xl shadow-lg border-r-8 border-orange-500 overflow-hidden">
+            <div class="bg-orange-50 p-4 border-b border-orange-100 flex items-center gap-4">
+                <div class="bg-orange-500 text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl shadow-md">5</div>
+                <div>
+                    <h2 class="text-2xl font-black text-orange-900">הערכה (Evaluate)</h2>
+                    <p class="text-orange-700 font-medium">התייחסות שיפוטית וערכית לרעיונות, מעשים, פתרונות וכדומה. היכולת לבצע שיפוט כמותי או איכותי של תוצר כלשהו ולהצדיק את הקריטריונים ששימשו לשיפוט.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-slate-100">
+                <div class="p-6 bg-rose-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-rose-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i> מיומנויות אנושיות
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        רפלקציה מטא-קוגניטיבית: הערכה הוליסטית של השלכות אתיות של דרכי פעולה חלופיות; זיהוי משמעות או מיקום בתוך הקשר היסטורי או דיסציפלינרי מלא.
+                    </p>
+                </div>
+                <div class="p-6 bg-blue-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-blue-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="users" class="w-4 h-4"></i> משימות כיתה בעקבות תשובת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>פיתוח קריטריונים להערכת איכות תשובות ב"מ</li>
+                        <li>השוואה ביקורתית בין מקורות מידע שונים</li>
+                        <li>הערכת התאמת הפתרון לדרישות המקוריות</li>
+                        <li>דרג מספר תשובות ב"מ שונות לפי קריטריונים שתגדיר</li>
+                        <li>בחן מהם ההשלכות שליליות לפתרון/תשובה המוצעת</li>
+                        <li>הערך את התשובה שקיבלת מה-ב"מ על פי 3 קריטריונים: דיוק, שימושיות, אתיות ואמינות</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-purple-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-purple-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i> משימות בעזרת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>מתן ציון לתשובות ב"מ על בסיס מחוון</li>
+                        <li>פיתוח קריטריונים להערכת תוצרי AI</li>
+                        <li>ביקורת של ב"מ על תשובה של ב"מ לפי מחוון שנבנה</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- LEVEL 6: Create -->
+        <article class="level-card bg-white rounded-2xl shadow-lg border-r-8 border-red-500 overflow-hidden">
+            <div class="bg-red-50 p-4 border-b border-red-100 flex items-center gap-4">
+                <div class="bg-red-500 text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl shadow-md">6</div>
+                <div>
+                    <h2 class="text-2xl font-black text-red-900">יצירה (Create)</h2>
+                    <p class="text-red-700 font-medium">היכולת ליצור תוכן חדש מתוך או בהשראת מידע אחר.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-slate-100">
+                <div class="p-6 bg-rose-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-rose-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i> מיומנויות אנושיות
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        מינוף חוויה אנושית: עיסוק בתהליכים יצירתיים הממנפים חוויות חיים, אינטראקציות חברתיות-רגשיות, אינטואיציה ושיפוט כדי לנסח פתרונות מקוריים.
+                    </p>
+                </div>
+                <div class="p-6 bg-blue-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-blue-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="users" class="w-4 h-4"></i> משימות כיתה בעקבות תשובת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>פיתוח פתרון חדשני המשלב תובנות מה-ב"מ עם רעיונות מקוריים</li>
+                        <li>יצירת מדריך או תדריך המשלב מידע ממקורות שונים</li>
+                        <li>תכנון פרויקט המיישם את הידע בצורה חדשנית</li>
+                        <li>צור מודל חדש המשלב את המידע שקיבלת מה-AI עם ידע קודם שלך</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-purple-50/30">
+                    <div class="flex items-center gap-2 mb-3 text-purple-700 font-bold uppercase text-xs tracking-wider">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i> משימות בעזרת AI
+                    </div>
+                    <ul class="custom-list text-slate-700 text-sm space-y-2">
+                        <li>שילוב מספר כלי AI ליצירת תוצר מורכב</li>
+                        <li>עריכה ושיפור של תוצרי AI לכדי יצירה מקורית</li>
+                        <li>יצירת תוצרים אישיים על פי תהליך הכולל:
+                            <ul class="list-none mr-4 mt-1 space-y-1 text-xs text-slate-600 border-r-2 border-purple-200 pr-2">
+                                <li><strong>חזון אישי:</strong> מה אתה רוצה להשיג?</li>
+                                <li><strong>איטרציות מרובות:</strong> שיפור מתמשך של התוצר והצגתן</li>
+                                <li><strong>בחירות מודעות:</strong> מה קיבלת מה-AI? מה דחית? למה?</li>
+                                <li><strong>ערך מוסף אנושי:</strong> מה אתה תרמת שה-AI לא יכול היה?</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- Footer / Takeaways -->
+       <footer class="mt-12 bg-slate-200 text-slate-700 p-4 rounded-xl shadow-sm text-center border-t-4 border-slate-300">
+  <h3 class="font-bold text-lg mb-2 flex items-center justify-center gap-2 text-slate-900">
+    <i data-lucide="info" class="w-5 h-5 text-indigo-600"></i> חשוב לזכור
+  </h3>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm">
+    <div class="bg-white p-2 rounded-lg border border-slate-300">
+      <p class="font-bold text-slate-900 mb-1">מגמת העלייה</p>
+      <p class="text-xs">ככל שעולים ברמות, המשימות הופכות פחות ניתנות להחלפה על ידי AI</p>
+    </div>
+    <div class="bg-white p-2 rounded-lg border border-slate-300">
+      <p class="font-bold text-slate-900 mb-1">ידע והבנה</p>
+      <p class="text-xs">AI מצוין בהן, לכן יש להתמקד בביקורת ובדיקה</p>
+    </div>
+    <div class="bg-white p-2 rounded-lg border border-slate-300">
+      <p class="font-bold text-slate-900 mb-1">ניתוח, הערכה ויצירה</p>
+      <p class="text-xs">כאן האדם הכרחי</p>
+    </div>
+  </div>
+  <p class="mt-4 text-slate-500 text-xs">
+    טבלה זו מבוססת על הטקסונומיה של בלום (1956) ועל מחקרי אוניברסיטת אורגון (2024) לגבי למידה עם בינה מלאכותית.
+  </p>
+</footer>
+
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
